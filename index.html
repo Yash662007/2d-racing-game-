@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Racing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="arcade-machine">
+        <div class="machine-top"></div>
+        <div class="machine-screen">
+            <div class="container">
+                <div class="left-side">
+                    <div class="scoreboard">
+                        <h2>Scoreboard</h2>
+                        <div class="score">Score: 0</div>
+                        <div class="high-score">High Score: 0</div>
+                        <div class="speed-indicator">Speed: 5</div>
+                        <div class="level-indicator">Level: 1</div>
+                    </div>
+                    <div class="left-panel">
+                        <h2>CONTROLS</h2>
+                        <div class="control-item">
+                            <span class="key">←</span>
+                            <span>Move Left</span>
+                        </div>
+                        <div class="control-item">
+                            <span class="key">→</span>
+                            <span>Move Right</span>
+                        </div>
+                        <div class="control-item">
+                            <span class="key">SPACE</span>
+                            <span>Pause</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="game">
+                    <div id="startScreen" class="overlay">
+                        <h1>RACING GAME</h1>
+                        <p>Use ← → Arrow Keys to change lanes</p>
+                        <p>Press SPACE to pause</p>
+                        <p>Avoid the blue cars!</p>
+                        <button id="startBtn">START GAME</button>
+                    </div>
+                    <div id="pauseScreen" class="overlay" style="display: none;">
+                        <h1>PAUSED</h1>
+                        <p>Press SPACE to resume</p>
+                    </div>
+                    <div id="gameOverScreen" class="overlay" style="display: none;">
+                        <h1>GAME OVER</h1>
+                        <p id="finalScore"></p>
+                        <div id="leaderboard"></div>
+                        <button id="restartBtn">RESTART</button>
+                    </div>
+                    <div class="background-scenery"></div>
+                    <div class="road">
+                        <div class="lane-line"></div>
+                        <div class="lane-line"></div>
+                        <div class="lane-line"></div>
+                        <div class="lane-line"></div>
+                        <div class="lane-line"></div>
+                    </div>
+                    <div class="car"></div>
+                </div>
+            </div>
+        </div>
+        <div class="machine-bottom">
+            <div class="control-panel"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
